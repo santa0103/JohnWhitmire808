@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Pierre-Andre Pierssol — Blockchain Development Enthusiast
+I'm John Whitmire — Blockchain Development Enthusiast
 
 ![Blockchain Developer](https://img.shields.io/badge/Blockchain-|‑DApp|Solidity|Web3-blue?style=for-the-badge&logo=ethereum&logoColor=white)
 
